@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passenger Counter App</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Passenger Counter</h1>
+    <p class="subtitle">Track every passenger in a clean and modern way</p>
+
+    <div class="counter-box">
+      <div class="label" >Current Count</div>
+      <div id="count">0</div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn-secondary" type="button" onclick="decrement()">-1</button>
+      <button class="btn-primary" type="button" onclick="increment()">+1</button>
+    </div>
+
+    <button class="btn-save" type="button" onclick="saveEntry()">Save Entry</button>
+
+    <div class="history">
+      <h2>Saved Entries</h2>
+      <ul id="entries">
+        <li class="empty">No entries yet</li>
+      </ul>
+    </div>
+  </div>
+</body>
+<script src="javascript.js" > </script>
+</html>
